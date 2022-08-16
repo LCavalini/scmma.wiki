@@ -1,3 +1,7 @@
+# Diagrama
+
+![Modelagem - Casos de Uso](https://user-images.githubusercontent.com/51751535/184757516-3d412fda-9bb1-4483-be4b-15543dfa5ef5.png)
+
 # Atores
 * Cliente: pessoa responsável por um terminal de autoatendimento. Por exemplo: comerciantes e administradores de terminais de ônibus e estações de trem e metrô Em caso de defeito do equipamento, o cliente pode abrir chamados de suporte técnico.
 * Técnico: funcionário que conserta terminais de autoatendimento. Existem técnicos de níveis diferentes, que atuam em problemas com graus de complexidade crescentes.
